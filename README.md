@@ -57,7 +57,7 @@ It is a race: Edge may sometimes flash or open the page anyway.
 
 Not included: a second (registry hook) mode, per-application exclusions, a separate installer.
 
-## Tests to run (none have been run yet)
+## Tests to run 
 | Test | How | Result |
 |---|---|---|
 | Edge-specific link | Test redirection button, or Win+R `microsoft-edge:https://example.com` | |
